@@ -1,0 +1,58 @@
+// MyPNJ Global Styles — Tailored for Material You + Tailwind
+
+@use "./tailwind" as *;
+
+// ============================================================
+// Base Reset & Material Symbols
+// ============================================================
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  background-color: theme('colors.background');
+  color: theme('colors.on-background');
+}
+
+body {
+  font-family: theme('fontFamily.body');
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  max-width: 430px;
+  margin: 0 auto;
+  position: relative;
+  min-height: 100dvh;
+}
+
+// Material Symbols Font Settings
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+.material-symbols-outlined.fill {
+  font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+// Hide scrollbars for chips and horizontal carousels
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+// Ensure elements filling safe area are correct
+.page-container {
+  min-height: 100dvh;
+  padding-bottom: 80px; /* Accounts for bottom-nav */
+}

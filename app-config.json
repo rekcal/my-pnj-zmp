@@ -1,0 +1,20 @@
+{
+  "app": {
+    "title": "MyPNJ",
+    "icon": "public/icon.png",
+    "coverImage": "public/cover.png"
+  },
+  "template": "react",
+  "miniapp": {
+    "appId": "mypnj-miniapp",
+    "version": "1.0.0",
+    "permissions": [
+      "scope.userInfo",
+      "scope.userPhonenumber",
+      "scope.runningApp"
+    ]
+  },
+  "redirect": {
+    "notFound": "/"
+  }
+}

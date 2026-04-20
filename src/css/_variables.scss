@@ -1,0 +1,61 @@
+// SCSS Variables for MyPNJ
+// Import in vite.config.mts via additionalData
+
+// ============================================================
+// VIP Color System (from BRD FR-02)
+// ============================================================
+
+// VIP 1 — Silver / Platinum
+$vip1-bg: #ebebeb;
+$vip1-text: #333333;
+$vip1-cta: #2d6be4;
+$vip1-progress: #bdbdbd;
+$vip1-badge: #c0c0c0;
+
+// VIP 2 — Gold
+$vip2-bg-from: #fff8e1;
+$vip2-bg-to: #f5deb3;
+$vip2-cta: #c9a84c;
+$vip2-progress: #d4af37;
+$vip2-badge: #d4af37;
+
+// VIP 3 — Prestige Gold
+$vip3-bg-from: #d4af37;
+$vip3-bg-to: #b8860b;
+$vip3-cta: #b8860b;
+$vip3-progress: #ffd700;
+$vip3-badge: #ffd700;
+
+// ============================================================
+// PNJ Brand Colors
+// ============================================================
+$pnj-gold: #d4af37;
+$pnj-gold-dark: #b8860b;
+$pnj-gold-light: #f5deb3;
+$pnj-bronze: #c9a84c;
+$pnj-red: #d0021b;
+$pnj-red-light: #fff0f0;
+$pnj-white: #ffffff;
+$pnj-bg: #f5f5f5;
+
+// ============================================================
+// Typography
+// ============================================================
+$font-sans: "Inter", system-ui, sans-serif;
+$font-display: "Outfit", "Inter", sans-serif;
+
+// ============================================================
+// Spacing & Layout
+// ============================================================
+$mobile-max-width: 390px;
+$bottom-nav-height: 64px;
+$header-height: 56px;
+$card-radius: 16px;
+$button-radius: 12px;
+
+// ============================================================
+// Transitions
+// ============================================================
+$transition-fast: 0.15s ease-out;
+$transition-normal: 0.25s ease-out;
+$transition-slow: 0.4s ease-out;

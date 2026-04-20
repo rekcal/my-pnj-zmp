@@ -1,0 +1,10 @@
+{
+  "cli": {
+    "version": "3.4.0"
+  },
+  "app": {
+    "id": "mypnj-miniapp",
+    "name": "MyPNJ",
+    "description": "Hệ thống Thành viên & Chăm sóc Khách hàng PNJ"
+  }
+}
